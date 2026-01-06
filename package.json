@@ -1,26 +1,28 @@
 {
-	"name": "supabase-cli-vscode",
-	"version": "1.0.0",
-	"description": "",
-	"main": "index.js",
-	"scripts": {
-		"test": "echo \"Error: no test specified\" && exit 1"
-	},
-	"repository": {
-		"type": "git",
-		"url": "git+https://github.com/quentintruffy/supabase-cli-vscode.git"
-	},
-	"keywords": [],
-	"author": "quentintruffy",
-	"license": "ISC",
-	"type": "commonjs",
-	"bugs": {
-		"url": "https://github.com/quentintruffy/supabase-cli-vscode/issues"
-	},
-	"homepage": "https://github.com/quentintruffy/supabase-cli-vscode#readme",
-	"devDependencies": {
-		"@types/node": "^25.0.3",
-		"@types/vscode": "^1.107.0",
-		"typescript": "^5.9.3"
-	}
+  "name": "supabase-cli-vscode",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "format": "prettier --write ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/quentintruffy/supabase-cli-vscode.git"
+  },
+  "keywords": [],
+  "author": "quentintruffy",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/quentintruffy/supabase-cli-vscode/issues"
+  },
+  "homepage": "https://github.com/quentintruffy/supabase-cli-vscode#readme",
+  "devDependencies": {
+    "@types/node": "^25.0.3",
+    "@types/vscode": "^1.107.0",
+    "prettier": "3.7.4",
+    "typescript": "^5.9.3"
+  }
 }
